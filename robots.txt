@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /cdn-cgi/
+Disallow: /*.txt$
+
+Sitemap: https://site.ru/sitemap.xml
