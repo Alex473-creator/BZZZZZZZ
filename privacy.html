@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Политика конфиденциальности — Steal and Deal Auto, Пермь</title>
+<meta name="description" content="Политика обработки персональных данных сайта Steal and Deal Auto: какие данные собираем, зачем, кому передаём, как отозвать согласие.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://site.ru/privacy.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Политика конфиденциальности — Steal and Deal Auto">
+<meta property="og:description" content="Какие персональные данные собирает сайт, зачем они нужны и как отозвать согласие на обработку.">
+<meta property="og:url" content="https://site.ru/privacy.html">
+<meta property="og:image" content="https://site.ru/og-perm.jpg">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300CC3A'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='19' font-weight='700' fill='%230A0A0A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0A0A0A; --card:#111214; --accent:#00CC3A; --accent-soft:rgba(0,204,58,.1);
+  --accent-line:rgba(0,204,58,.3);
+  --text:#FFF; --muted:#9AA0A6; --line:rgba(255,255,255,.08); --line-strong:rgba(255,255,255,.16);
+  --radius:16px; --radius-sm:12px; --radius-pill:999px; --ease:cubic-bezier(.4,0,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--bg)}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  font-size:clamp(15px,.25vw + 12.5px,17px);line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:900px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+
+.hdr{
+  position:sticky;top:0;z-index:20;
+  background:rgba(10,10,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;letter-spacing:-.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.logo small{display:block;font-size:9px;letter-spacing:.28em;color:var(--muted);font-weight:500;margin-top:-2px}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);transition:color .2s var(--ease)}
+.back:hover{color:var(--accent)}
+.back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+main{padding-block:clamp(28px,4vw,56px) clamp(40px,6vw,80px)}
+h1{font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(24px,2.2vw + 14px,40px);line-height:1.2;letter-spacing:-.02em;margin:0 0 10px}
+.upd{color:var(--muted);font-size:13px;margin:0 0 clamp(20px,3vw,36px)}
+
+h2{
+  font-family:'Montserrat',sans-serif;font-weight:700;
+  font-size:clamp(17px,1vw + 12px,23px);line-height:1.3;letter-spacing:-.01em;
+  margin:clamp(28px,3.4vw,44px) 0 12px;scroll-margin-top:84px;
+}
+h3{font-size:clamp(15px,.5vw + 11px,18px);font-weight:600;margin:20px 0 8px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:7px}
+strong{font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:clamp(28px,3.4vw,44px) 0}
+
+.note{
+  border:1px solid var(--accent-line);background:var(--accent-soft);
+  border-radius:var(--radius-sm);padding:14px 16px;margin:16px 0;
+  font-size:14.5px;
+}
+.note p:last-child{margin-bottom:0}
+
+.req{
+  border:1px solid var(--line);background:var(--card);border-radius:var(--radius-sm);
+  padding:16px;margin:14px 0;
+}
+.req dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;font-size:14.5px}
+.req dt{color:var(--muted)}
+.req dd{margin:0}
+@media (max-width:520px){.req dl{grid-template-columns:1fr;gap:2px 0}.req dt{margin-top:8px}}
+
+.toc{
+  border:1px solid var(--line);background:var(--card);border-radius:var(--radius-sm);
+  padding:16px 18px;margin-bottom:clamp(24px,3vw,40px);
+}
+.toc h2{margin:0 0 10px;font-size:15px}
+.toc ol{margin:0;padding-left:20px;font-size:14.5px}
+.toc a{color:var(--muted);transition:color .2s var(--ease)}
+.toc a:hover{color:var(--accent)}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+
+footer{border-top:1px solid var(--line);padding-block:clamp(20px,3vw,32px)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+.ft a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="container hdr__in">
+    <a class="logo" href="index.html">STEAL<span>&amp;</span>DEAL<small>AUTO · ПЕРМЬ</small></a>
+    <a class="back" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg>
+      На главную
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <h1>Политика конфиденциальности</h1>
+    <p class="upd">Политика обработки персональных данных. Редакция от 7 декабря 2026 года.</p>
+
+    <div class="note">
+      <p><strong>Что нужно дополнить перед публикацией.</strong> В разделе 2 отмечены поля в квадратных скобках — юридическое наименование, ИНН, ОГРН и адрес. Без них документ не имеет силы: по 152-ФЗ оператор обязан быть идентифицирован.</p>
+    </div>
+
+    <nav class="toc" aria-label="Содержание">
+      <h2>Содержание</h2>
+      <ol>
+        <li><a href="#s1">Общие положения</a></li>
+        <li><a href="#s2">Оператор</a></li>
+        <li><a href="#s3">Какие данные мы собираем</a></li>
+        <li><a href="#s4">Зачем нужны данные</a></li>
+        <li><a href="#s5">Правовые основания</a></li>
+        <li><a href="#s6">Как и сколько храним</a></li>
+        <li><a href="#s7">Кому передаём данные</a></li>
+        <li><a href="#s8">Cookies и аналитика</a></li>
+        <li><a href="#s9">Ваши права</a></li>
+        <li><a href="#consent">Согласие на обработку</a></li>
+        <li><a href="#s11">Безопасность</a></li>
+        <li><a href="#terms">Условия использования сайта</a></li>
+        <li><a href="#s13">Изменения политики</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="s1">1. Общие положения</h2>
+    <p>Настоящая Политика определяет порядок обработки и защиты персональных данных пользователей сайта <strong>site.ru</strong> (далее — Сайт) и составлена в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+    <p>Используя Сайт и отправляя заявку через форму, вы подтверждаете, что ознакомились с настоящей Политикой и согласны с обработкой ваших данных на описанных условиях. Если вы не согласны — пожалуйста, не отправляйте форму; связаться с нами можно по телефону.</p>
+    <p>Политика распространяется только на Сайт. Страницы во внешних сервисах (ВКонтакте, Telegram, MAX, Яндекс.Карты) регулируются правилами этих сервисов.</p>
+
+    <h2 id="s2">2. Оператор</h2>
+    <p>Оператор персональных данных — лицо, которое определяет цели и состав обрабатываемых данных:</p>
+
+    <div class="req">
+      <dl>
+        <dt>Наименование</dt><dd>[ИП Иванов Иван Иванович / ООО «…»]</dd>
+        <dt>ИНН</dt><dd>[__________]</dd>
+        <dt>ОГРН / ОГРНИП</dt><dd>[__________]</dd>
+        <dt>Адрес</dt><dd>г. Пермь[, улица, дом]</dd>
+        <dt>Телефон</dt><dd><a href="tel:+79922111466">+7 (992) 211-14-66</a></dd>
+        <dt>Электронная почта</dt><dd>[укажите адрес для обращений по персональным данным]</dd>
+      </dl>
+    </div>
+
+    <p class="note"><strong>Обратите внимание.</strong> Адрес электронной почты здесь обязателен: именно на него направляются запросы об отзыве согласия и доступе к данным. Мы убрали email из футера сайта по вашей просьбе, но в юридическом документе контакт для обращений должен быть.</p>
+
+    <h2 id="s3">3. Какие данные мы собираем</h2>
+    <p><strong>Данные, которые вы сообщаете сами</strong> через форму заявки:</p>
+    <ul>
+      <li>имя — как к вам обращаться;</li>
+      <li>номер телефона;</li>
+      <li>марка и модель автомобиля (если указали);</li>
+      <li>адрес страницы, с которой отправлена заявка;</li>
+      <li>дата и время отправки.</li>
+    </ul>
+    <p><strong>Данные, передаваемые автоматически</strong> при посещении Сайта:</p>
+    <ul>
+      <li>IP-адрес, тип браузера и устройства, разрешение экрана;</li>
+      <li>источник перехода и страницы просмотра;</li>
+      <li>файлы cookie.</li>
+    </ul>
+    <p>Мы <strong>не собираем</strong> специальные категории данных: сведения о здоровье, национальности, религии, политических взглядах, биометрию. Мы не запрашиваем данные банковских карт — оплата через Сайт не проводится.</p>
+
+    <h2 id="s4">4. Зачем нужны данные</h2>
+    <table>
+      <thead><tr><th>Данные</th><th>Цель</th></tr></thead>
+      <tbody>
+        <tr><td>Имя, телефон</td><td>Связаться по заявке, назвать стоимость выкупа, согласовать осмотр</td></tr>
+        <tr><td>Марка и модель авто</td><td>Предварительная оценка до звонка</td></tr>
+        <tr><td>Технические данные, cookie</td><td>Работоспособность Сайта, статистика посещений, оценка эффективности рекламы</td></tr>
+      </tbody>
+    </table>
+    <p>Мы не используем ваши данные для рассылок без отдельного согласия, не продаём и не передаём их третьим лицам для их собственного маркетинга.</p>
+
+    <h2 id="s5">5. Правовые основания</h2>
+    <ul>
+      <li><strong>Согласие субъекта</strong> — ст. 6 ч. 1 п. 1 152-ФЗ. Вы даёте его, отмечая галочку в форме перед отправкой.</li>
+      <li><strong>Исполнение договора</strong> — ст. 6 ч. 1 п. 5, когда обработка нужна для оценки и выкупа автомобиля.</li>
+      <li><strong>Законные интересы оператора</strong> — ст. 6 ч. 1 п. 7, в части защиты от спама и мошеннических заявок.</li>
+    </ul>
+
+    <h2 id="s6">6. Как и сколько храним</h2>
+    <p>Обработка включает сбор, запись, систематизацию, накопление, хранение, уточнение, извлечение, использование, удаление и уничтожение данных. Обработка ведётся как с использованием средств автоматизации, так и без них.</p>
+    <p>Сроки хранения:</p>
+    <ul>
+      <li><strong>заявки, не приведшие к сделке</strong> — 12 месяцев с даты обращения, затем удаляются;</li>
+      <li><strong>данные по состоявшимся сделкам</strong> — срок, установленный законодательством для документов бухгалтерского и налогового учёта;</li>
+      <li><strong>cookie и статистика</strong> — до 24 месяцев.</li>
+    </ul>
+    <p>Базы данных с персональными данными граждан РФ размещаются на серверах, расположенных на территории Российской Федерации, в соответствии со ст. 18 ч. 5 152-ФЗ.</p>
+
+    <h2 id="s7">7. Кому передаём данные</h2>
+    <p>Для работы формы заявки данные передаются в мессенджеры, через которые мы получаем уведомления:</p>
+    <table>
+      <thead><tr><th>Получатель</th><th>Что передаётся</th><th>Зачем</th></tr></thead>
+      <tbody>
+        <tr><td>Telegram (Telegram Messenger Inc.)</td><td>текст заявки: имя, телефон, авто</td><td>Мгновенное уведомление менеджера</td></tr>
+        <tr><td>ВКонтакте (ООО «ВК»)</td><td>текст заявки: имя, телефон, авто</td><td>Резервное уведомление</td></tr>
+        <tr><td>Хостинг сайта</td><td>технические логи</td><td>Работа и защита Сайта</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <p><strong>О трансграничной передаче.</strong> Уведомления в Telegram обрабатываются за пределами Российской Федерации. Отправляя форму, вы соглашаетесь на такую передачу в объёме, необходимом для доставки уведомления. Если это для вас неприемлемо — позвоните по телефону, мы примем заявку без использования формы.</p>
+    </div>
+    <p>Иным третьим лицам данные передаются только по законному требованию уполномоченных органов.</p>
+
+    <h2 id="s8">8. Cookies и аналитика</h2>
+    <p>Cookie — небольшие файлы, которые браузер сохраняет при посещении Сайта. Мы используем их для:</p>
+    <ul>
+      <li><strong>технических нужд</strong> — запоминание состояния форм и интерфейса;</li>
+      <li><strong>статистики</strong> — сколько людей зашло, какие страницы смотрели, с каких источников пришли.</li>
+    </ul>
+    <p>Вы можете отключить cookie в настройках браузера. Сайт продолжит работать, но часть функций может стать недоступной.</p>
+    <p>Если на Сайте подключены системы веб-аналитики (Яндекс.Метрика, Google Analytics) или пиксели рекламных сетей, они собирают обезличенные данные по своим правилам. Управлять ими можно через настройки браузера и сервисы отказа от отслеживания.</p>
+
+    <h2 id="s9">9. Ваши права</h2>
+    <p>Как субъект персональных данных вы вправе:</p>
+    <ul>
+      <li>получить информацию об обработке своих данных;</li>
+      <li>требовать уточнения, блокирования или уничтожения данных, если они неполны, устарели, неточны или незаконно получены;</li>
+      <li>отозвать согласие на обработку в любой момент;</li>
+      <li>обжаловать действия оператора в Роскомнадзоре или в суде.</li>
+    </ul>
+    <p>Запрос направляется на адрес электронной почты оператора из раздела 2 или почтой по указанному адресу. В запросе укажите фамилию, имя, контакт для ответа и суть требования. Мы отвечаем в течение <strong>30 дней</strong> с даты получения запроса.</p>
+    <p>После отзыва согласия обработка прекращается, а данные уничтожаются в срок, не превышающий 30 дней, — кроме случаев, когда закон требует их дальнейшего хранения.</p>
+
+    <h2 id="consent">10. Согласие на обработку персональных данных</h2>
+    <p>Отмечая галочку «Согласен с политикой обработки персональных данных» и нажимая «Отправить заявку», вы свободно, своей волей и в своём интересе даёте согласие на обработку указанных данных на следующих условиях:</p>
+    <ul>
+      <li><strong>Оператор</strong> — лицо, указанное в разделе 2.</li>
+      <li><strong>Перечень данных</strong> — имя, телефон, марка и модель автомобиля.</li>
+      <li><strong>Цели</strong> — обработка заявки, связь с вами, оценка автомобиля, заключение и исполнение договора купли-продажи.</li>
+      <li><strong>Действия</strong> — сбор, запись, систематизация, накопление, хранение, уточнение, использование, передача в объёме раздела 7, удаление, уничтожение.</li>
+      <li><strong>Срок действия</strong> — до достижения целей обработки либо до отзыва согласия.</li>
+      <li><strong>Отзыв</strong> — в любой момент письменным обращением на контакт оператора.</li>
+    </ul>
+    <p>Согласие на получение рекламных сообщений даётся отдельно и не входит в настоящее согласие. Отсутствие такого согласия не мешает обработке заявки.</p>
+
+    <h2 id="s11">11. Безопасность</h2>
+    <p>Оператор принимает правовые, организационные и технические меры для защиты данных от неправомерного доступа, уничтожения, изменения, блокирования и распространения:</p>
+    <ul>
+      <li>передача данных между браузером и Сайтом защищена протоколом HTTPS;</li>
+      <li>доступ к уведомлениям с заявками ограничен кругом лиц, которым он необходим по работе;</li>
+      <li>в форме используются защитные механизмы против автоматических отправок;</li>
+      <li>доступ к административным панелям и сервисам защищён паролями и двухфакторной аутентификацией, где это возможно.</li>
+    </ul>
+    <p>При этом ни один способ передачи данных через интернет не даёт абсолютной гарантии. Оператор не несёт ответственности за последствия раскрытия данных, произошедшего по вине третьих лиц или самого пользователя.</p>
+
+    <h2 id="terms">12. Условия использования сайта</h2>
+    <ul>
+      <li>Сайт носит информационный характер. Материалы не являются публичной офертой по смыслу ст. 437 ГК РФ.</li>
+      <li>Оценка автомобиля бесплатна и не создаёт обязательств ни для одной из сторон.</li>
+      <li>Указанные на Сайте суммы и сроки носят ориентировочный характер. Окончательная стоимость определяется после осмотра и фиксируется в договоре.</li>
+      <li>Фотографии в галерее — изображения реально выкупленных автомобилей. Персональные данные прежних владельцев не раскрываются.</li>
+      <li>Полное или частичное копирование материалов Сайта без письменного разрешения не допускается.</li>
+      <li>Оператор вправе изменять содержание Сайта и условия оказания услуг в любое время.</li>
+    </ul>
+
+    <h2 id="s13">13. Изменения политики</h2>
+    <p>Оператор вправе изменять настоящую Политику. Новая редакция вступает в силу с момента публикации на этой странице, если в ней не указано иное. Дата редакции указана в начале документа.</p>
+    <p>Действующая редакция всегда доступна по адресу <strong>site.ru/privacy.html</strong>. При существенных изменениях мы обновим дату в заголовке — рекомендуем проверять её при повторном обращении через форму.</p>
+
+    <hr>
+
+    <p>Вопросы по обработке персональных данных — по телефону <a href="tel:+79922111466" style="color:var(--accent)">+7 (992) 211-14-66</a> или на адрес электронной почты оператора из раздела 2.</p>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container ft">
+    <span>© 2026 Steal and Deal Auto. Выкуп авто в Перми.</span>
+    <span><a href="index.html">Главная</a> · <a href="gallery/index.html">Галерея</a> · <a href="tel:+79922111466">+7 (992) 211-14-66</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
