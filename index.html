@@ -1760,19 +1760,6 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
   .form-success__icon svg{animation:none;stroke-dashoffset:0}
   .field.is-error input,.check.is-error{animation:none}
 }
-
-/* ---------- районы: flex закрывает пустоту в последнем ряду ---------- */
-.zones__grid{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
-.zone{flex:1 1 200px;max-width:100%}
-@media (max-width:520px){.zone{flex:1 1 100%}}
-
-.reviews__track{cursor:grab}
-.reviews__track.is-dragging{cursor:grabbing;scroll-behavior:auto}
-.reviews__track.is-dragging *{pointer-events:none}
-.reviews__track:focus-visible{outline:2px solid var(--accent-line);outline-offset:4px}
-
-/* ---------- контакты: 3 карточки на всю ширину ---------- */
-.contacts{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 </style>
 <script type="application/ld+json">
 {
@@ -2540,7 +2527,7 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
 
               <label class="check" id="fCheck">
                 <input type="checkbox" name="agree" required>
-                <span>Согласен с <a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a></span>
+                <span>Согласен с <a href="#" target="_blank" rel="noopener">политикой обработки персональных данных</a></span>
               </label>
 
               <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Отправить заявку</button>
@@ -2585,6 +2572,10 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
         <div class="contact">
           <span class="contact__label">Телефон</span>
           <a href="tel:+79922111466" class="contact__value" data-goal="phone_click">+7 (992) 211-14-66</a>
+        </div>
+        <div class="contact">
+          <span class="contact__label">Email</span>
+          <a href="/cdn-cgi/l/email-protection#cda4a3aba28dbeb9a8aca1a9a8aca1e0acb8b9a2e3bfb8" class="contact__value"><span class="__cf_email__" data-cfemail="7a13141c153a090e1f1b161e1f1b16571b0f0e1554080f">[email&#160;protected]</span></a>
         </div>
         <div class="contact">
           <span class="contact__label">Режим работы</span>
@@ -2639,7 +2630,7 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
             <h4>Выкуп авто в Свердловском районе</h4>
             <span class="zone__name">Свердловский район</span>
-            <p class="zone__text">Куйбышева, Чкалова, Юбилейный, Краснополянская, Солдатова, микрорайоны Парковый и Краснополянский. Самый крупный район Перми по числу заявок: оценщиков несколько, поэтому приезжаем даже в час пик и без наценки за пробки. Выкупаем авто у ПГНИУ, Политеха, ТЦ «СпешиLove» и на Юбилейном.</p>
+            <p class="zone__text">Куйбышева, Чкалова, Юбилейный. Самый крупный район по числу заявок.</p>
           </div>
         </div>
 
@@ -2699,7 +2690,7 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
         <h4>Контакты</h4>
         <ul>
           <li><a href="tel:+79922111466" data-goal="phone_click">+7 (992) 211-14-66</a></li>
-          
+          <li><a href="/cdn-cgi/l/email-protection#fd94939b92bd8e89989c9199989c91d09c888992d38f88"><span class="__cf_email__" data-cfemail="01686f676e41727564606d6564606d2c6074756e2f7374">[email&#160;protected]</span></a></li>
           <li>г. Пермь</li>
           <li>Ежедневно 09:00 — 21:00</li>
         </ul>
@@ -2708,9 +2699,9 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
 
     <div class="footer__bottom">
       <div class="footer__legal">
-        <a href="privacy.html">Политика конфиденциальности</a>
-        <a href="privacy.html#terms">Пользовательское соглашение</a>
-        <a href="privacy.html#consent">Согласие на обработку данных</a>
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Пользовательское соглашение</a>
+        <a href="#">Согласие на обработку данных</a>
       </div>
       <span class="footer__copy">© 2026 Steal and Deal Auto. Все права защищены.</span>
     </div>
@@ -2746,11 +2737,11 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
      КОНФИГУРАЦИЯ ЗАЯВОК — ВПИШИТЕ СВОИ ЗНАЧЕНИЯ
      ========================================================== */
   var LEAD_CONFIG = {
-    TG_BOT_TOKEN : '9141708345:AAFwqVJGFooMw7okWpWHX6uIJuyOGtuepjQ',
-    TG_CHAT_ID   : '8316375358',
-    VK_TOKEN     : 'vk1.a.NCIiIHc9DQCpzvaKXkwWmJc_REHfqiTkA4w2-J-tgKSkW9P8XaK4yQ2FJqyLKJRLa7_AgqYj9RX_Nf6MyAIsZbTZKC9391md-YUVghZOVMXkW1b_2JgNOGGsD4nUrspec1gQZU6E9x8tVttyEN6GH2mT5ZQjV_W3yfFH75aRD2iVoDau0ZM7hm7h1SLg3AZulfXuuIPRseTEGF_RsGE49g',
-    VK_GROUP_ID  : '774265577',
-    VK_PEER_ID   : '',   // пусто = определить автоматически (см. vkPeer)
+    TG_BOT_TOKEN : '',   // токен бота от @BotFather
+    TG_CHAT_ID   : '',   // ваш chat_id (например 123456789)
+    VK_TOKEN     : '',   // ключ доступа сообщества
+    VK_GROUP_ID  : '',   // id сообщества, только цифры
+    VK_PEER_ID   : '',   // ваш user id, куда придёт сообщение
     VK_API_VERSION : '5.199'
   };
 
@@ -2788,63 +2779,22 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
     }).then(function (r) { return r.ok; }).catch(function () { return false; });
   }
 
-  /* --- ВК: получатель ---
-     Если VK_PEER_ID не задан, берём адресата из последнего диалога сообщества.
-     Владельцу достаточно один раз написать своему сообществу — id запомнится.
-     Надёжнее указать VK_PEER_ID вручную. */
-  var VK_PEER_KEY = 'sd_vk_peer';
-
-  function vkPeer() {
-    if (LEAD_CONFIG.VK_PEER_ID) return Promise.resolve(String(LEAD_CONFIG.VK_PEER_ID));
-
-    try {
-      var cached = localStorage.getItem(VK_PEER_KEY);
-      if (cached) return Promise.resolve(cached);
-    } catch (e) {}
-
+  function sendVk(text) {
+    if (!LEAD_CONFIG.VK_TOKEN || !LEAD_CONFIG.VK_GROUP_ID || !LEAD_CONFIG.VK_PEER_ID) {
+      return Promise.resolve(false);
+    }
     var body = new URLSearchParams({
       access_token: LEAD_CONFIG.VK_TOKEN,
       group_id: LEAD_CONFIG.VK_GROUP_ID,
-      count: '1',
+      peer_id: LEAD_CONFIG.VK_PEER_ID,
+      random_id: String(Math.floor(Math.random() * 2147483647)),
+      message: text,
       v: LEAD_CONFIG.VK_API_VERSION
     });
-
-    return fetch('https://api.vk.com/method/messages.getConversations', { method: 'POST', body: body })
+    return fetch('https://api.vk.com/method/messages.send', { method: 'POST', body: body })
       .then(function (r) { return r.json(); })
-      .then(function (d) {
-        var items = (d.response && d.response.items) || [];
-        var peer = items[0] && items[0].conversation && items[0].conversation.peer;
-        if (!peer || peer.type !== 'user') return null;
-        var id = String(peer.id);
-        try { localStorage.setItem(VK_PEER_KEY, id); } catch (e) {}
-        return id;
-      })
-      .catch(function () { return null; });
-  }
-
-  function sendVk(text) {
-    if (!LEAD_CONFIG.VK_TOKEN || !LEAD_CONFIG.VK_GROUP_ID) return Promise.resolve(false);
-
-    return vkPeer().then(function (peerId) {
-      if (!peerId) return false;
-
-      var body = new URLSearchParams({
-        access_token: LEAD_CONFIG.VK_TOKEN,
-        group_id: LEAD_CONFIG.VK_GROUP_ID,
-        peer_id: peerId,
-        random_id: String(Math.floor(Math.random() * 2147483647)),
-        message: text,
-        v: LEAD_CONFIG.VK_API_VERSION
-      });
-
-      return fetch('https://api.vk.com/method/messages.send', { method: 'POST', body: body })
-        .then(function (r) { return r.json(); })
-        .then(function (d) {
-          if (d.error) console.warn('[vk]', d.error.error_code, d.error.error_msg);
-          return !d.error;
-        })
-        .catch(function () { return false; });
-    });
+      .then(function (d) { return !d.error; })
+      .catch(function () { return false; });
   }
 
   function sendLead(p) {
@@ -2962,69 +2912,19 @@ section[id]{scroll-margin-top:clamp(66px,5vw,100px)}
     }
 
     function updateArrows() {
-      var max = track.scrollWidth - track.clientWidth;
-      /* допуск 2px: дробные ширины не дают дойти до max точно */
+      var max = track.scrollWidth - track.clientWidth - 2;
       prev.disabled = track.scrollLeft <= 2;
-      next.disabled = track.scrollLeft >= max - 2;
-      track.classList.toggle('is-scrollable', max > 4);
+      next.disabled = track.scrollLeft >= max;
     }
 
-    function go(dir) {
-      track.scrollBy({ left: dir * stepSize(), behavior: 'smooth' });
-    }
-
-    prev.addEventListener('click', function () { go(-1); });
-    next.addEventListener('click', function () { go(1); });
-
-    /* клавиатура: стрелки, когда лента в фокусе */
-    track.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
-      if (e.key === 'Home') { e.preventDefault(); track.scrollTo({ left: 0, behavior: 'smooth' }); }
-      if (e.key === 'End') { e.preventDefault(); track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () {
+      track.scrollBy({ left: -stepSize(), behavior: 'smooth' });
     });
-
-    /* перетаскивание мышью на десктопе */
-    var down = false, startX = 0, startLeft = 0, moved = false;
-
-    track.addEventListener('pointerdown', function (e) {
-      if (e.pointerType !== 'mouse') return;
-      down = true;
-      moved = false;
-      startX = e.clientX;
-      startLeft = track.scrollLeft;
-      track.classList.add('is-dragging');
+    next.addEventListener('click', function () {
+      track.scrollBy({ left: stepSize(), behavior: 'smooth' });
     });
-
-    track.addEventListener('pointermove', function (e) {
-      if (!down) return;
-      var dx = e.clientX - startX;
-      if (Math.abs(dx) > 4) moved = true;
-      track.scrollLeft = startLeft - dx;
-    });
-
-    function endDrag() {
-      if (!down) return;
-      down = false;
-      track.classList.remove('is-dragging');
-      updateArrows();
-    }
-    track.addEventListener('pointerup', endDrag);
-    track.addEventListener('pointercancel', endDrag);
-    track.addEventListener('pointerleave', endDrag);
-
-    /* не открывать ссылку, если это было перетаскивание */
-    track.addEventListener('click', function (e) {
-      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
-    }, true);
-
     track.addEventListener('scroll', updateArrows, { passive: true });
     window.addEventListener('resize', updateArrows);
-
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(updateArrows).observe(track);
-    }
-    window.addEventListener('load', updateArrows);
     updateArrows();
   }
 
